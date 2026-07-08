@@ -1,5 +1,5 @@
 import React, { ReactNode } from 'react';
-import './d.css';
+import './Dialog.css';
 
 interface DialogProps {
   isOpen: boolean;
@@ -55,7 +55,7 @@ export default function Dialog({
 
         {footer && (
           <div className="dialog-footer">
-            {footer}
+            {footer}``
           </div>
         )}
       </div>
