@@ -1,5 +1,5 @@
-import React, { useEffect, useState } from "react";
-import { toast, ToastContainer } from 'react-toastify';
+import { useEffect, useState } from "react";
+import { toast } from 'react-toastify';
 import DayCard from "./DayCard";
 import axios from 'axios';
 
