@@ -140,7 +140,6 @@ ul{
 }
 .sidebar-icon{
     font-size: 25px;
-    position: absolute;
     left: 10px;
     cursor: pointer;
     transition: all 0.3s;
