@@ -1,0 +1,68 @@
+/* components/Sidebar/ConfirmDialog.css */
+.confirm-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 8px 0;
+}
+
+.confirm-icon {
+  font-size: 56px;
+  color: #f59e0b;
+  margin-bottom: 16px;
+}
+
+.confirm-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 8px 0;
+}
+
+.confirm-file {
+  font-size: 16px;
+  font-weight: 500;
+  color: #ef4444;
+  margin: 0 0 4px 0;
+}
+
+.confirm-hint {
+  font-size: 14px;
+  color: #9ca3af;
+  margin: 0 0 20px 0;
+}
+
+.confirm-actions {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.confirm-no, .confirm-yes {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+}
+
+.confirm-no {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.confirm-no:hover { background: #e5e7eb; }
+
+.confirm-yes {
+  background: #ef4444;
+  color: #fff;
+}
+
+.confirm-yes:hover {
+  background: #dc2626;
+  transform: scale(1.02);
+}
