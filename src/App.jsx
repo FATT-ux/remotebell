@@ -1,10 +1,9 @@
-import React, { useEffect, useState } from "react";
-import { toast, ToastContainer } from 'react-toastify';
-import { FaBars } from "react-icons/fa";
+import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 import Header from "./components/Header";
-import AlarmComponent from "./components/AlarmComponent";
-import Schedule from "./components/Schedule/Schedule";
+import AlarmComponent from "./components/Alarm/AlarmComponent";
+import Schedule from './components/Schedule/Schedule';
+
 
 function App () {
     return(
