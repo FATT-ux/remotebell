@@ -1,0 +1,205 @@
+/* components/PopUp/PopUp.css */
+
+/* Override dialog styles for popup */
+.popup-dialog .dialog-body {
+  padding: 24px;
+}
+
+.popup-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Input fields */
+.popup-fields {
+  display: flex;
+  gap: 12px;
+}
+
+.popup-input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.2s;
+  outline: none;
+}
+
+.popup-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.popup-input::placeholder {
+  color: #9ca3af;
+}
+
+/* Audio list */
+.popup-audio-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.popup-audio-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.popup-audio-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.popup-audio-list::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+
+.popup-audio-list::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+.popup-audio-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #4b5563;
+  margin: 0 0 4px 0;
+}
+
+/* Audio item */
+.popup-audio-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: #fafbfc;
+}
+
+.popup-audio-item:hover {
+  border-color: #93bbfc;
+  background: #eff6ff;
+}
+
+.popup-audio-item-selected {
+  border-color: #3b82f6;
+  background: #dbeafe;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.popup-audio-name {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1f2937;
+  margin: 0;
+  min-width: 100px;
+}
+
+.popup-audio-player {
+  flex: 2;
+  max-width: 280px;
+  height: 32px;
+  border-radius: 4px;
+}
+
+.popup-audio-check {
+  color: #3b82f6;
+  font-size: 20px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* Loading & empty states */
+.popup-loading {
+  text-align: center;
+  color: #6b7280;
+  padding: 30px 0;
+}
+
+.popup-empty {
+  text-align: center;
+  color: #9ca3af;
+  padding: 30px 0;
+}
+
+/* Action buttons */
+.popup-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-top: 16px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.popup-btn {
+  padding: 10px 28px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.popup-btn-cancel {
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+}
+
+.popup-btn-cancel:hover {
+  background: #e5e7eb;
+}
+
+.popup-btn-submit {
+  background: #3b82f6;
+  color: #ffffff;
+}
+
+.popup-btn-submit:hover:not(:disabled) {
+  background: #2563eb;
+  transform: scale(1.02);
+}
+
+.popup-btn-submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .popup-fields {
+    flex-direction: column;
+  }
+
+  .popup-audio-item {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .popup-audio-player {
+    max-width: 100%;
+  }
+
+  .popup-audio-check {
+    align-self: flex-end;
+  }
+
+  .popup-actions {
+    flex-direction: column-reverse;
+  }
+
+  .popup-btn {
+    width: 100%;
+  }
+}

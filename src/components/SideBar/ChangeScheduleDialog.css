@@ -1,0 +1,35 @@
+.change-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 16px;
+  border-top: 1px solid #e5e7eb;
+  margin-top: 16px;
+}
+
+.change-cancel {
+  padding: 8px 24px;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.change-cancel:hover { background: #e5e7eb; }
+
+.file-name{
+  font-size: 17px;
+  cursor: pointer;
+  transition: color 0.3s;
+  display: inline-block;
+  border: 1.5px solid #ececec;
+  min-width: 200px;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.file-name:hover{
+  border-color: #3b82f6;
+  background: #eff6ff;
+  color: #3b82f6;
+}

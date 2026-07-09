@@ -1,0 +1,213 @@
+/* App.css - Main Styles */
+
+/* Reset & Base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Helvetica", Arial, sans-serif;
+  background: #f5f7fa;
+  color: #1f2937;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  padding: 0 16px;
+  margin: 0 auto;
+}
+
+/* Buttons - Global */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #ffffff;
+  background: #ef4444;
+}
+
+.btn:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-add {
+  background: #3b82f6;
+  width: 100%;
+  padding: 14px;
+  font-size: 15px;
+  margin-top: 8px;
+}
+
+.btn-add:hover {
+  background: #2563eb;
+}
+
+/* DayCard Component */
+.day-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: all 0.2s ease;
+  margin-bottom: 20px;
+}
+
+.day-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.day-card-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 16px 0;
+  padding: 0 4px;
+}
+
+.day-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.day-card-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.day-card-item:hover {
+  background: #f9fafb;
+}
+
+.day-card-event {
+  font-size: 14px;
+  color: #374151;
+  flex: 1;
+  margin-right: 12px;
+}
+
+.day-card-delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.day-card-delete-btn:hover {
+  background: #fee2e2;
+  transform: scale(1.1);
+}
+
+.day-card-trash {
+  width: 18px;
+  height: 18px;
+  opacity: 0.5;
+  transition: opacity 0.2s;
+}
+
+.day-card-delete-btn:hover .day-card-trash {
+  opacity: 1;
+}
+
+.day-card-divider {
+  border: none;
+  border-top: 1px solid #f3f4f6;
+  margin: 4px 0 0 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 12px;
+  }
+
+  .day-card {
+    padding: 16px;
+  }
+
+  .day-card-title {
+    font-size: 18px;
+  }
+
+  .day-card-event {
+    font-size: 13px;
+  }
+
+  .btn {
+    padding: 8px 18px;
+    font-size: 14px;
+  }
+
+  .btn-add {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .day-card {
+    padding: 12px;
+  }
+
+  .day-card-item {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .day-card-event {
+    font-size: 12px;
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .day-card-delete-btn {
+    align-self: flex-end;
+  }
+}
+
+/* Utility classes - reuse from utility.css */
+.text-center { text-align: center; }
+.text-sm { font-size: 14px; }
+.text-gray { color: #6b7280; }
+.mt-2 { margin-top: 8px; }
+.mb-2 { margin-bottom: 8px; }
+.gap-2 { gap: 8px; }
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
