@@ -14,7 +14,6 @@ export default function Sidebar({ isOpen, onClose }: SidebarProps) {
   const [showDelete, setShowDelete] = useState(false);
 
   if (!isOpen) return null;
-
   return (
     <>
       <aside className="sidebar">
