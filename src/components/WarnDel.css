@@ -1,0 +1,77 @@
+/* components/WarnDel/WarnDel.css */
+.warn-del-dialog .dialog-body {
+  padding: 32px 24px 20px;
+}
+
+.warn-del-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.warn-del-icon {
+  font-size: 56px;
+  color: #f59e0b;
+  margin-bottom: 16px;
+}
+
+.warn-del-icon svg {
+  display: block;
+}
+
+.warn-del-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 8px 0;
+}
+
+.warn-del-time {
+  font-size: 16px;
+  font-weight: 500;
+  color: #ef4444;
+  margin: 0 0 4px 0;
+}
+
+.warn-del-hint {
+  font-size: 14px;
+  color: #9ca3af;
+  margin: 0 0 20px 0;
+}
+
+.warn-del-actions {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.warn-del-btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.warn-del-btn-no {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.warn-del-btn-no:hover {
+  background: #e5e7eb;
+}
+
+.warn-del-btn-yes {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.warn-del-btn-yes:hover {
+  background: #dc2626;
+  transform: scale(1.02);
+}
